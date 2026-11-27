@@ -68,8 +68,6 @@ Tunnisteet viittaavat alkuperäisiin ehdotuslistoihin.
 
 
 ## Viikkohaku 27.11.2026
-- 1 Valderrama ym.: The impact of monetary policy on productivity, EKP OP 402 (16.11.2026) – https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op402.en.pdf
-- 3 Altavilla ym.: Monetary policy, segmented capital markets and innovation, EKP WP 3311 (17.11.2026) – https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3311~66cc2a4d65.en.pdf
 - 4 Ropponen & Wang: Investointikannustimen verotuottomenetys, ETLA Raportti 185 (19.11.2026) – https://www.etla.fi/julkaisut/raportit/investointikannustimen-verotuottomenetys-peruslaskelma-ja-herkkyystarkastelut/
 - 7 Gu: Measuring Public Service Productivity in Canada, IPM 51 (2026) – https://csls.ca/wp-content/uploads/2026/11/IPM_51_Gu.pdf
 - 10 Revoltella, Brasili & Feás: Owning the road, not paying the toll, Bruegel WP 32/2026 (24.11.2026) – https://www.bruegel.org/working-paper/owning-road-not-paying-toll-how-europe-can-keep-returns-ai
