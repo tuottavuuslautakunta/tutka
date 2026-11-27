@@ -37,7 +37,7 @@ Lähteet on koottu Tutkan alkuvaiheen hauista (11/2024–10/2026). Painota suoma
 
 **Suomi**
 - ETLA: raportit, muistiot, working papers – https://www.etla.fi/julkaisut/ (sivut ja PDF:t latautuvat suoraan)
-- Labore (Palkansaajien tutkimuslaitos): https://labore.fi/julkaisut/
+- Labore (Palkansaajien tutkimuslaitos): listaus https://labore.fi/julkaisu/ ja RSS https://labore.fi/julkaisu/feed/ (osoite /julkaisut/ palauttaa 404)
 - VATT ja VATT Datahuone: https://vatt.fi/julkaisut ; Doria-arkisto https://doria.fi
 - Suomen Pankki: BoF Bulletin https://www.bofbulletin.fi , Euro & talous https://www.eurojatalous.fi , BoF Economics Review
 - PTT: https://www.ptt.fi/julkaisut/
@@ -63,7 +63,8 @@ Lähteet on koottu Tutkan alkuvaiheen hauista (11/2024–10/2026). Painota suoma
 - EIB (Investment Report, working papers), BIS working papers, WIPO (aineettomat)
 
 **Akateeminen tutkimus**
-- NBER new working papers (erityisesti Productivity, Innovation & Entrepreneurship -ohjelma) – https://www.nber.org/papers
+- NBER new working papers (erityisesti Productivity, Innovation & Entrepreneurship -ohjelma) – listaus-API https://www.nber.org/api/v1/working_page_listing/contentType/working_paper/_/_/search?page=1&perPage=50&sortBy=public_date (HTML-listaus ei aina lataudu)
+- EKP:n julkaisut RSS-syötteestä (Occasional ja Working Papers); cepr.org on Cloudflaren takana, käytä RePEcia (https://ideas.repec.org/s/cpr/ceprdp.html)
 - CEPR discussion papers ja VoxEU, IZA discussion papers, CEP (LSE) discussion/occasional papers
 - International Productivity Monitor (https://csls.ca), Economic Policy, AER, QJE, JPE, REStud, Econometrica,
   AEJ-sarjat, Journal of Financial Economics (uudet numerot vain, jos tuottavuusaiheisia)
