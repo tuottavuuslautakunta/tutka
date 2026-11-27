@@ -74,7 +74,5 @@ Tunnisteet viittaavat alkuperäisiin ehdotuslistoihin.
 - 6 Pretnar, Kydland & Kydland: Aging and Structural Change: Cost Disease in the Care Sector, NBER WP 36024 (16.11.2026) – https://www.nber.org/papers/w36024
 - 7 Gu: Measuring Public Service Productivity in Canada, IPM 51 (2026) – https://csls.ca/wp-content/uploads/2026/11/IPM_51_Gu.pdf
 - 8 Amorim Cabaço & Ravn: Antitrust, Market Power, and U.S. Economic Outcomes, CEPR DP 22186 (16.11.2026) – https://ideas.repec.org/p/cpr/ceprdp/22186.html
-- 9 Jones & Tonetti: Past Automation and Future AI, NBER WP 36050 (23.11.2026) – https://www.nber.org/papers/w36050
 - 10 Revoltella, Brasili & Feás: Owning the road, not paying the toll, Bruegel WP 32/2026 (24.11.2026) – https://www.bruegel.org/working-paper/owning-road-not-paying-toll-how-europe-can-keep-returns-ai
 - 11 Kangasharju, Kuusi & Pääkkönen: EU:n uusi rahoituskehys…, ETLA Muistio 191 (24.11.2026) – https://www.etla.fi/julkaisut/muistiot/eun-uusi-rahoituskehys-lisaa-suomen-mahdollisuuksia-uudistua/
-- 12 Firm Productivity and the Composition of Jobs in the Green Economy, ETLA WP 154 (2.11.2026) – https://www.etla.fi/julkaisut/working-papers/firm-productivity-and-the-composition-of-jobs-in-the-green-economy-factor-reallocation-with-heterogeneous-clean-destinations/
