@@ -75,11 +75,9 @@ Tunnisteet viittaavat alkuperäisiin ehdotuslistoihin.
 
 ## Viikkohaku 4.12.2026
 - 3 Ylhäinen: Suomen ja Ruotsin yritysrahoitusympäristöjen institutionaaliset erot, ETLA WP 156 (3.12.2026) – https://www.etla.fi/julkaisut/working-papers/suomen-ja-ruotsin-yritysrahoitusymparistojen-institutionaaliset-erot/
-- 4 Ropponen & Wang: Investointien verokannusteiden vaikutukset tutkimuskirjallisuuden valossa, ETLA Raportti 186 (30.11.2026) – https://www.etla.fi/julkaisut/raportit/investointien-verokannusteiden-vaikutukset-tutkimuskirjallisuuden-valossa/
 - 5 Komatsuzaki & Renault: Labor Productivity Growth in the Nordics, IMF WP/26/178 (28.8.2026) – https://ideas.repec.org/p/imf/imfwpa/2026-178.html
 - 6 Sachverständigenrat: Jahresgutachten 2026/27, Nationaler Produktivitätsbericht (11.11.2026) – https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/gutachten/jg202627/JG202627_Gesamtausgabe.pdf
 - 7 Aho: Soveltuvuusvaatimukset ja kilpailu julkisissa hankinnoissa, KKV Katsauksia 6/2026 (1.12.2026) – https://www.kkv.fi/tutkimus-ja-vaikuttaminen/julkaisut/katsaukset/soveltuvuusvaatimukset-ja-kilpailu-julkisissa-hankinnoissa-katsauksia-6-2026/
-- 8 Aghion ym.: Lost in Transition: Financial Barriers to New Technologies, NBER WP 36061 (30.11.2026) – https://www.nber.org/papers/w36061
 - 9 De Loecker & Eeckhout: The Macroeconomics of Market Power, CEPR DP 22211 (11/2026) – https://ideas.repec.org/p/cpr/ceprdp/22211.html
 - 10 Tingvall: Almis företagsutlåning och företagens exportprestanda, Tillväxtanalys 2026:20 (1.12.2026) – https://www.tillvaxtanalys.se/publikationer/rapport/rapportserien/almisforetagsutlaningochforetagensexportprestanda.129353.html
 - 11 Gupta, Gupta & Simintzi: Who Benefits from Remote Work?, NBER WP 36067 (30.11.2026) – https://www.nber.org/papers/w36067
