@@ -74,8 +74,6 @@ Tunnisteet viittaavat alkuperäisiin ehdotuslistoihin.
 - 11 Kangasharju, Kuusi & Pääkkönen: EU:n uusi rahoituskehys…, ETLA Muistio 191 (24.11.2026) – https://www.etla.fi/julkaisut/muistiot/eun-uusi-rahoituskehys-lisaa-suomen-mahdollisuuksia-uudistua/
 
 ## Viikkohaku 4.12.2026
-- 1 Ali-Yrkkö ym.: Suomalaisyhtiöt asettavat tavoitteita mutta ruotsalaiset kasvavat, ETLA Raportti 187 (3.12.2026) – https://www.etla.fi/julkaisut/raportit/suomalaisyhtiot-asettavat-tavoitteita-mutta-ruotsalaiset-kasvavat-helsingin-ja-tukholman-porssiyhtioiden-vertailu-2015-2025/
-- 2 Kangasharju: Suomalaisyritykset säästävät, ruotsalaiset kasvavat, ETLA Muistio 192 (3.12.2026) – https://www.etla.fi/julkaisut/muistiot/suomalaisyritykset-saastavat-ruotsalaiset-kasvavat-investointien-rahoituksen-ja-osingonjaon-vertailu/
 - 3 Ylhäinen: Suomen ja Ruotsin yritysrahoitusympäristöjen institutionaaliset erot, ETLA WP 156 (3.12.2026) – https://www.etla.fi/julkaisut/working-papers/suomen-ja-ruotsin-yritysrahoitusymparistojen-institutionaaliset-erot/
 - 4 Ropponen & Wang: Investointien verokannusteiden vaikutukset tutkimuskirjallisuuden valossa, ETLA Raportti 186 (30.11.2026) – https://www.etla.fi/julkaisut/raportit/investointien-verokannusteiden-vaikutukset-tutkimuskirjallisuuden-valossa/
 - 5 Komatsuzaki & Renault: Labor Productivity Growth in the Nordics, IMF WP/26/178 (28.8.2026) – https://ideas.repec.org/p/imf/imfwpa/2026-178.html
