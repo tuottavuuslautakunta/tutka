@@ -79,3 +79,15 @@ Tunnisteet viittaavat alkuperäisiin ehdotuslistoihin.
 - 9 De Loecker & Eeckhout: The Macroeconomics of Market Power, CEPR DP 22211 (11/2026) – https://ideas.repec.org/p/cpr/ceprdp/22211.html
 - 10 Tingvall: Almis företagsutlåning och företagens exportprestanda, Tillväxtanalys 2026:20 (1.12.2026) – https://www.tillvaxtanalys.se/publikationer/rapport/rapportserien/almisforetagsutlaningochforetagensexportprestanda.129353.html
 - 11 Gupta, Gupta & Simintzi: Who Benefits from Remote Work?, NBER WP 36067 (30.11.2026) – https://www.nber.org/papers/w36067
+
+## Viikkohaku 11.12.2026
+- 1 Eerola, Gulan, Obstbaum & Vanhala: Suomen talouskasvu vaatii osaamisen vahvistamista…, Suomen Pankki (9.12.2026) – https://www.eurojatalous.fi/artikkeli/analyysi/2026/suomen-talouskasvu-vaatii-osaamisen-vahvistamista-ja-voimavarojen-parempaa-kohdentumista/ (raportti https://urn.fi/URN:ISBN:978-952-323-455-0)
+- 2 Produktivitätsrat: Produktivitätsbericht 2026 (4.12.2026) – https://www.produktivitaetsrat.at/dam/jcr:8cf1aa5f-3328-4ec7-87be-bf022366fcaf/PROD-Bericht_2026_Screen_v2.pdf
+- 3 OECD Economic Outlook 2026/2, luku 2: Adopting Artificial Intelligence (4.12.2026) – https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf
+- 4 Turban, Burget & Ocal: Minimum capital requirements and business dynamism, OECD Economics WP 1880 (8.12.2026) – https://ideas.repec.org/p/oec/ecoaaa/1880-en.html
+- 5 Piipponen ym.: Elintarvikeketjun tila ja kehitys Suomessa 2016–2026, KKV Tutkimusraportteja 6/2026 (9.12.2026) – https://www.kkv.fi/tutkimus-ja-vaikuttaminen/julkaisut/tutkimusraportit/elintarvikeketjun-tila-ja-kehitys-suomessa-2016-2026-markkinavoima-ostajavoima-kaupan-omat-tuotemerkit-ja-markkinasignaalien-valittyminen-tutkimusraportteja-6-2026/
+- 6 Causa, Shin & Tanaka: The anatomy of public sector employment, OECD Economics WP 1881 (8.12.2026) – https://ideas.repec.org/p/oec/ecoaaa/1881-en.html
+- 7 Kaitila ym.: Kiina 2.0 -sokki, ETLA Raportti 189 (9.12.2026) – https://www.etla.fi/julkaisut/raportit/kiina-2-0-sokki/
+- 8 Dubois, Moisson & Tirole: Patent Vouchers as Innovation Incentives, CEPR DP 22234 (12/2026) – https://ideas.repec.org/p/cpr/ceprdp/22234.html
+- 9 Abidi, El Herradi & Sakha: AI Diffusion, Implementation Capacity, and Firm Performance, IMF WP/26/253 (20.11.2026) – https://ideas.repec.org/p/imf/imfwpa/2026-253.html
+- 10 Kanninen ym.: Kohdentuvatko saatavuusharkinnan alueelliset vapautuspäätökset työvoimapula-aloille?, Yhteiskuntapolitiikka 91(5–6) (4.12.2026) – https://labore.fi/julkaisu/kohdentuvatko-saatavuusharkinnan-alueelliset-vapautuspaatokset-tyovoimapula-aloille/
