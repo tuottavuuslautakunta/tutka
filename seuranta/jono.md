@@ -88,3 +88,17 @@ Tunnisteet viittaavat alkuperäisiin ehdotuslistoihin.
 - 8 Dubois, Moisson & Tirole: Patent Vouchers as Innovation Incentives, CEPR DP 22234 (12/2026) – https://ideas.repec.org/p/cpr/ceprdp/22234.html
 - 9 Abidi, El Herradi & Sakha: AI Diffusion, Implementation Capacity, and Firm Performance, IMF WP/26/253 (20.11.2026) – https://ideas.repec.org/p/imf/imfwpa/2026-253.html
 - 10 Kanninen ym.: Kohdentuvatko saatavuusharkinnan alueelliset vapautuspäätökset työvoimapula-aloille?, Yhteiskuntapolitiikka 91(5–6) (4.12.2026) – https://labore.fi/julkaisu/kohdentuvatko-saatavuusharkinnan-alueelliset-vapautuspaatokset-tyovoimapula-aloille/
+
+## Viikkohaku 18.12.2026
+- 1 Maliranta: Suurin nousu, suurin pudotus – Suomen toimialarakenteen murros eurooppalaisessa vertailussa, Labore Analyysit 2026/11, 17.12.2026 – https://labore.fi/julkaisu/suurin-nousu-suurin-pudotus/
+- 2 Hyytinen: Teollisuuspolitiikka ja suhteellinen etu tekoälyn aikakaudella – Pienen avotalouden näkökulma, KAK 122(4), Talous ja politiikka, 16.12.2026 – https://journal.fi/kak/article/view/195823
+- 3 OECD: A changing competition environment – Understanding the forces at play, OECD STI Working Papers 2026/10, 17.12.2026 – https://ideas.repec.org/p/oec/stiaaa/2026-10-en.html
+- 4 Darvas, Sangers & Veugelers: A bigger budget is not enough – How to make European Union innovation funding deliver, Bruegel Policy Brief 26/2026, 17.12.2026 – https://www.bruegel.org/policy-brief/bigger-budget-not-enough-how-make-european-union-innovation-funding-deliver
+- 5 Koskinen & Kotamäki: Vienti Venäjälle loppui – löysivätkö yritykset uusia vientimarkkinoita?, KAK 122(4), 16.12.2026 – https://journal.fi/kak/article/view/186823
+- 6 Tillväxtanalys: Bättre överblick – bättre styrning. En standardiserad metod för att redovisa statligt företagsfrämjande, Tillväxtanalys PM 2026:08, 11.12.2026 – https://www.tillvaxtanalys.se/publikationer/pm/pm/battreoverblickbattrestyrning.129398.html
+- 7 Fenizia & Kirchmaier: Working from Home – Heterogeneous Gains and the Role of Managers, NBER WP 36132, 14.12.2026 – https://www.nber.org/papers/w36132
+- 8 Iori, Kreiman, Santoleri & Verzillo: From Frontier Research to Innovation – Evidence from ERC Proof of Concept Grants, IZA DP 19153, 12/2026 (päivä ei varmistettu) – https://ideas.repec.org/p/iza/izadps/dp19153.html
+- 9 Kittelsen ym. (Oslo Economics): Effektivitet og produktivitet i spesialisthelsetjenesten, Oslo Economics 2026-103, joulukuu 2026 (päivä ei varmistettu) – https://www.regjeringen.no/contentassets/9d5e65df21a8403c8d79d7b4549e73a8/effektivitet-og-produktivitet-i-spesialisthelsetjenesten-rapport-fra-oslo-economics.pdf
+- 10 OECD: Strengthening Pro-Productivity Institutions and Policymaking in Portugal, OECD, 10/2026 (aiemmin julkaistu, päivä ei varmistettu) – https://doi.org/10.1787/82ebc713-en
+- 11 Reshid, Boström & Svensson: Evaluation of Subsidies for Commercialization of Clean Energy Innovations, Tillväxtanalys WP 2026:08, 11.12.2026 – https://www.tillvaxtanalys.se/publikationer/wp/wp/utvarderingavstodtillkommersialiseringavinnovationerinomrenenergi.129399.html
+- 12 NCPC: Bulletin 26-3 Business Dynamism in Ireland – New Insights from Administrative Data, Irlannin kilpailukykyneuvosto, 16.12.2026 – https://www.competitiveness.ie/latest-news/bulletin-26-3-business-dynamism-in-ireland-new-insights-from-administrative-data/
