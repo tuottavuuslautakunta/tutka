@@ -102,3 +102,17 @@ Tunnisteet viittaavat alkuperäisiin ehdotuslistoihin.
 - 10 OECD: Strengthening Pro-Productivity Institutions and Policymaking in Portugal, OECD, 10/2026 (aiemmin julkaistu, päivä ei varmistettu) – https://doi.org/10.1787/82ebc713-en
 - 11 Reshid, Boström & Svensson: Evaluation of Subsidies for Commercialization of Clean Energy Innovations, Tillväxtanalys WP 2026:08, 11.12.2026 – https://www.tillvaxtanalys.se/publikationer/wp/wp/utvarderingavstodtillkommersialiseringavinnovationerinomrenenergi.129399.html
 - 12 NCPC: Bulletin 26-3 Business Dynamism in Ireland – New Insights from Administrative Data, Irlannin kilpailukykyneuvosto, 16.12.2026 – https://www.competitiveness.ie/latest-news/bulletin-26-3-business-dynamism-in-ireland-new-insights-from-administrative-data/
+
+## Viikkohaku 25.12.2026
+- 1 Koski & Maliranta: Suomen kasvuvaje suhteessa Ruotsiin – tuottavuus, kriisit ja sopeutuminen, Valtioneuvoston tutkimustoiminta, Policy Brief 2026:13, 22./23.12.2026 – https://www.etla.fi/julkaisut/muut-julkaisut/suomen-kasvuvaje-suhteessa-ruotsiin-tuottavuus-kriisit-ja-sopeutuminen/
+- 2 Ali-Yrkkö, Kaitila, Koski, Kässi, Markkanen, Pajarinen & Rouvinen: Aineeton pääoma Suomen uudistumisen ja kasvun lähteenä – Suuntaviivoja tuleville politiikkatoimille, Valtioneuvoston tutkimustoiminta 2026:11, 11.12.2026 (aiemmin julkaistu) – https://www.etla.fi/julkaisut/muut-julkaisut/aineeton-paaoma-suomen-uudistumisen-ja-kasvun-lahteena-suuntaviivoja-tuleville-politiikkatoimille/
+- 3 Guarascio, Licchetta, Reljic & Zezza: Industrial Policy and Productivity Dynamics in the European Union, EK DG ECFIN, European Economy Discussion Paper 263, 15.12.2026 – https://economy-finance.ec.europa.eu/publications/industrial-policy-and-productivity-dynamics-european-union_en
+- 4 Gal, Hooley, Millot, Ozturk & Unsal: Business investment in the digital age and the role of policies, OECD Economics WP 1883, 18.12.2026 – https://ideas.repec.org/p/oec/ecoaaa/1883-en.html
+- 5 Chetty, Dossi, Smith, Van Reenen, Zidar & Zwick: Creating New Businesses in America – The Determinants of and Returns to Entrepreneurship, NBER WP 36158, 21.12.2026 – https://www.nber.org/papers/w36158
+- 6 Maliranta: Luottamus, turva ja muutosvalmius – tekoäly suomalaisilla työpaikoilla, osa II, Labore Analyysit 2026/12, 22.12.2026 – https://labore.fi/julkaisu/luottamus-turva-ja-muutosvalmius-tekoaly-suomalaisilla-tyopaikoilla-osa-ii/
+- 7 Maczulskij: Itsensätyöllistämisen yleistyminen Suomessa – Työmarkkinasiirtymät ja yrittäjyyden rakennemuutos, ETLA Raportti 191, 21.12.2026 – https://www.etla.fi/julkaisut/raportit/itsensatyollistamisen-yleistyminen-suomessa-tyomarkkinasiirtymat-ja-yrittajyyden-rakennemuutos/
+- 8 Kurronen & Mäki-Fränti: Suomen teollisuus vie entistä enemmän palveluita, Suomen Pankki, Euro & talous, 18.12.2026 – https://www.eurojatalous.fi/artikkeli/analyysi/2026/suomen-teollisuus-vie-entista-enemman-palveluita/
+- 9 Rubens, Setzler & Yeh: Conduct in U.S. Labor Markets, NBER WP 36153, 21.12.2026 – https://www.nber.org/papers/w36153
+- 10 Reichardt & Reis: Why Do Firms Prefer the US over the EU?, CEPR DP 22285, 12/2026 (päivä ei varmistettu) – https://ideas.repec.org/p/cpr/ceprdp/22285.html
+- 11 Autor, Markussen, Nybom, Restrepo, Røed & Salomons: In Heels and Backwards, NBER WP 36123, 14.12.2026 (aiemmin julkaistu) – https://www.nber.org/papers/w36123
+- 12 Anthropic Economic Index report: Undercurrents, Anthropic, 15.12.2026 – https://www.anthropic.com/research/economic-index-december-2026-report
