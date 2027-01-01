@@ -116,3 +116,15 @@ Tunnisteet viittaavat alkuperäisiin ehdotuslistoihin.
 - 10 Reichardt & Reis: Why Do Firms Prefer the US over the EU?, CEPR DP 22285, 12/2026 (päivä ei varmistettu) – https://ideas.repec.org/p/cpr/ceprdp/22285.html
 - 11 Autor, Markussen, Nybom, Restrepo, Røed & Salomons: In Heels and Backwards, NBER WP 36123, 14.12.2026 (aiemmin julkaistu) – https://www.nber.org/papers/w36123
 - 12 Anthropic Economic Index report: Undercurrents, Anthropic, 15.12.2026 – https://www.anthropic.com/research/economic-index-december-2026-report
+
+## Viikkohaku 1.1.2027
+- 1 Kuosmanen: Who Gets to the Productivity Frontier? Comparing Approaches to Identifying Frontier Firms, ETLA Working Papers 157, 28.12.2026 – https://www.etla.fi/julkaisut/working-papers/who-gets-to-the-productivity-frontier-comparing-approaches-to-identifying-frontier-firms/
+- 2 Ségard & Licchetta: Business dynamism in the EU is not sufficient, EK DG ECFIN, ThinkBite 5, 18.12.2026 (aiemmin julkaistu) – https://economy-finance.ec.europa.eu/publications/business-dynamism-eu-not-sufficient_en
+- 3 Becker, Edmond, Midrigan & Xu: The Spatial Distribution of Markups, NBER WP 36196, 28.12.2026 – https://www.nber.org/papers/w36196
+- 4 Svensson: Government Venture Capital and Financial Constraints – Growth and Credit Effects among Swedish SMEs, IFN WP 1574, 17.11.2026 (aiemmin julkaistu) – https://ideas.repec.org/p/hhs/iuiwop/1574.html
+- 5 Boldrick ym.: Alternative policy instruments for strengthening the relative competitiveness of industry, TEM:n julkaisuja 2026:40, 14.12.2026 (aiemmin julkaistu) – https://julkaisut.valtioneuvosto.fi/handle/11111/14114
+- 6 Corbo, Lans & Strid: AI, productivity growth and real-time assessments of resource utilisation, Riksbank Economic Commentary 9/2026, 16.12.2026 (aiemmin julkaistu) – https://www.riksbank.se/globalassets/media/rapporter/ekonomiska-kommentarer/engelska/2026/ai-productivity-growth-and-real-time-assessments-of-resource-utilisation.pdf
+- 7 Carvalho, Jaimovich & Rebelo: The Innovation Engel Curve, CEPR DP 22344, 12/2026 (päivä ei varmistettu) – https://ideas.repec.org/p/cpr/ceprdp/22344.html
+- 8 Pönkä & Sariola: Vaihtoehtoislaskelma – Tekoälyn nopeamman käyttöönoton suhdannevaikutukset Suomen talouteen, Suomen Pankki, Euro & talous, 30.12.2026 – https://www.eurojatalous.fi/artikkeli/ennuste/2026/vaihtoehtoislaskelma-tekoalyn-nopeamman-kayttoonoton-suhdannevaikutukset-suomen-talouteen/
+- 9 Hermle, Jones ym.: AI for Scientific Discovery – How Researchers Use Claude, NBER WP 36184, 28.12.2026 – https://www.nber.org/papers/w36184
+- 10 Breinlich, Leromain & Magli: Mind the Break-Up – When Policy Disrupts Firms' Supply Chains, CEPR DP 22352, 12/2026 (päivä ei varmistettu) – https://ideas.repec.org/p/cpr/ceprdp/22352.html
